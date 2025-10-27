@@ -12,7 +12,7 @@ if not api_key:
 
 client = genai.configure(api_key=api_key)
 
-def load_feed(filename="feed_100.json"):
+def load_feed(filename="feed.json"):
     """Load Twitter feed from JSON file."""
     try:
         with open(filename, "r", encoding="utf-8") as f:

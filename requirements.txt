@@ -1,0 +1,6 @@
+python-dotenv
+playwright
+requests
+
+google-generativeai
+
